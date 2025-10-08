@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "595675451267",
+    "project_id": "role-base-authentication-8bca2",
+    "storage_bucket": "role-base-authentication-8bca2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:595675451267:android:2dc8456cda3d20a67970b6",
+        "android_client_info": {
+          "package_name": "com.example.rollebase_authentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyBuy4z46nt9wSdSBIdiGzzX4ZKP3YDp8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
